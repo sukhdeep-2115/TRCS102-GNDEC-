@@ -6,7 +6,7 @@ arr.push(34);
 console.log(arr)
 
 //unshift for addition at starting
-arr.unshift("rohit")
+arr.unshift("sukhdeep")
 console.log(arr)
 
 

@@ -1,5 +1,5 @@
 const obj={
-    name:"rohit",
+    name:"sukhdeep",
     age:34,
     course:"CSE",
     college:"GNDEC"

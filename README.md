@@ -1,5 +1,5 @@
 # TRCS102-GNDEC-
-This is daily diary for the TRCS102 training 
+My Name is Sukhdeep Singh and this is daily diary for the TRCS102 training 
 
 # Daily Training Diary – Day 1
 On the very first day, we learn some basic concepts of html 
